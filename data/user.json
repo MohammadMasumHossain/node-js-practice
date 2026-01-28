@@ -1,0 +1,6 @@
+{
+  "name": "Jhon Doe",
+  "age": 25,
+  "email": "jhon@example.com",
+  "hobbies": ["coding", "reading", "gaming"]
+}

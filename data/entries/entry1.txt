@@ -1,0 +1,3 @@
+Mood: Happy
+
+Today i started learning Node.js!
